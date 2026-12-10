@@ -1,0 +1,4 @@
+,train,val,test
+BENIGN,45982,11496,24634
+DoS Hulk,9680,2420,5185
+FTP-Patator,332,83,178

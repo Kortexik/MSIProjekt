@@ -1,0 +1,6 @@
+etap,rekordy,odpadło
+wczytane (wszystkie klasy),1138612,0
+po filtrze klas,1111116,27496
+po usunięciu NaN/inf,1109555,1561
+po usunięciu duplikatów,999895,109660
+po próbkowaniu (10%),99990,899905
